@@ -1,0 +1,22 @@
+# Python virtual environment
+.venv/
+
+# DBT target directory (compiled artifacts)
+target/
+
+# DBT logs directory
+logs/
+
+# DBT artifacts (e.g., warehouse.duckdb)
+warehouse.duckdb
+
+# IDE/Editor files (e.g., VSCode, PyCharm)
+.vscode/
+.idea/
+
+# macOS system files
+.DS_Store
+
+# Python bytecode
+*.pyc
+*.pyo
